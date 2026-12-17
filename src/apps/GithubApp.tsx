@@ -14,7 +14,7 @@ export default function GithubApp() {
             className="w-48 h-48 rounded-full border-2 border-blue-500/30 z-10 relative object-cover shadow-xl"
           />
           <div>
-            <h1 className="text-2xl font-bold text-white">Ishaan Jha</h1>
+            <h2 className="text-2xl font-bold text-white">Ishaan Jha</h2>
             <h2 className="text-xl text-[#8b949e] font-light">24f3003771</h2>
           </div>
           <button className="w-full bg-[#21262d] hover:bg-[#30363d] border border-[#363b42] rounded-md py-1.5 font-medium transition-colors text-sm">

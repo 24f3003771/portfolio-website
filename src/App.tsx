@@ -7,6 +7,9 @@ import Widgets from "./components/Widgets";
 import DesktopIcons from "./components/DesktopIcons";
 import BootSequence from "./components/BootSequence";
 import IPhoneView from "./components/IPhoneView";
+import Wallpaper from "./components/Wallpaper";
+import DesktopHero from "./components/DesktopHero";
+import SeoSummary from "./components/SeoSummary";
 
 // Apps Content
 import AboutMe from "./apps/AboutMe";
@@ -128,15 +131,10 @@ function App() {
     };
   }, []);
 
-  // When booted: On desktop open terminal and play audio; on mobile play audio and show iPhone home screen
+  // When booted: play ambient audio. The desktop now lands on the hero; apps open on demand.
   useEffect(() => {
-    if (hasBooted) {
-      playBgAudio();
-      if (!isMobile) {
-        openApp("terminal");
-      }
-    }
-  }, [hasBooted, isMobile]);
+    if (hasBooted) playBgAudio();
+  }, [hasBooted]);
 
   return (
     <div className="w-screen h-screen overflow-hidden relative select-none">
@@ -147,6 +145,7 @@ function App() {
       </AnimatePresence>
 
       {/* ---------------- MOBILE IPHONE VIEW (<768px) ---------------- */}
+      {isMobile && <SeoSummary />}
       {isMobile ? (
         <IPhoneView
           onOpenApp={openApp}
@@ -156,15 +155,12 @@ function App() {
         />
       ) : (
         /* ---------------- DESKTOP MACOS VIEW (>=768px) ---------------- */
-        <div
-          className="w-full h-full bg-cover bg-center relative"
-          style={{
-            backgroundImage: "url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=2564&auto=format&fit=crop')",
-          }}
-        >
-          <TopBar />
+        <div className="w-full h-full relative">
+          <Wallpaper />
+          <TopBar onOpen={openApp} />
           
-          <div className="relative w-full h-full pt-8 pb-16">
+          <main className="relative w-full h-full pt-8 pb-16">
+            <DesktopHero onOpen={openApp} />
             <DesktopIcons onOpen={openApp} />
             <Widgets />
             <AnimatePresence>
@@ -183,7 +179,7 @@ function App() {
                 </Window>
               ))}
             </AnimatePresence>
-          </div>
+          </main>
 
           <Dock onOpen={openApp} openWindows={openWindows.map(w => w.id)} />
         </div>

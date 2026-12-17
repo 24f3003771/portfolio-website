@@ -1,0 +1,13 @@
+{
+  "name": "Ishaan Jha — Portfolio",
+  "short_name": "Ishaan Jha",
+  "description": "Interactive macOS-style portfolio of Ishaan Jha — Founder Office @ Ecofone, IIM Bangalore & IIT Madras.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07070c",
+  "theme_color": "#07070c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/ishaan.jpg", "sizes": "800x800", "type": "image/jpeg" }
+  ]
+}

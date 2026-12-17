@@ -21,7 +21,7 @@ export default function AboutMe() {
       {/* Name and Tagline */}
       <div>
         <div className="flex items-center justify-center gap-2">
-          <h1 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">Ishaan Jha</h1>
+          <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-white">Ishaan Jha</h2>
           <Sparkles size={18} className="text-amber-400" />
         </div>
         <p className="text-sm sm:text-base text-cyan-300 font-medium mt-1">

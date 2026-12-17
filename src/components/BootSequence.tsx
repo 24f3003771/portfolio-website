@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Power, Command } from "lucide-react";
+import { Power } from "lucide-react";
 import { playBootChime, playClick, playBgAudio } from "../utils/audio";
 
 interface BootSequenceProps {
@@ -48,8 +48,13 @@ export default function BootSequence({ onComplete }: BootSequenceProps) {
         initial={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         transition={{ duration: 0.8, ease: "easeInOut" }}
-        className="fixed inset-0 z-[9999] bg-black flex flex-col items-center justify-center"
+        className="fixed inset-0 z-[9999] bg-[#07070c] flex flex-col items-center justify-center overflow-hidden"
       >
+        <div aria-hidden className="absolute inset-0 pointer-events-none">
+          <div className="aurora-blob aurora-a" style={{ opacity: 0.35 }} />
+          <div className="aurora-blob aurora-b" style={{ opacity: 0.35 }} />
+          <div className="wallpaper-grain" />
+        </div>
         <AnimatePresence mode="wait">
           {step === 'power' && (
             <motion.div
@@ -58,18 +63,24 @@ export default function BootSequence({ onComplete }: BootSequenceProps) {
               animate={{ opacity: 1, scale: 1 }}
               exit={{ opacity: 0, scale: 0.9, filter: "blur(10px)" }}
               transition={{ duration: 0.5 }}
-              className="flex flex-col items-center justify-center cursor-pointer group"
+              className="relative flex flex-col items-center justify-center cursor-pointer group"
               onClick={handlePowerClick}
             >
-              <div className="w-24 h-24 rounded-full bg-white/5 border border-white/10 flex items-center justify-center group-hover:bg-white/10 group-hover:shadow-[0_0_30px_rgba(255,255,255,0.2)] transition-all duration-300">
-                <Power size={48} className="text-white/60 group-hover:text-white transition-colors duration-300" />
+              <p className="mb-10 text-center px-6">
+                <span className="block text-5xl sm:text-6xl font-bold tracking-[-0.04em] text-white">
+                  Ishaan <span className="font-display italic font-normal text-gradient pr-1">Jha</span>
+                </span>
+                <span className="block mt-3 text-sm text-white/50 leading-relaxed">Founder Office @ Ecofone<span className="hidden sm:inline"> · </span><br className="sm:hidden" />IIM Bangalore × IIT Madras</span>
+              </p>
+              <div className="w-20 h-20 rounded-full glass-dark flex items-center justify-center group-hover:bg-white/10 group-hover:shadow-[0_0_40px_rgba(167,139,250,0.45)] group-hover:scale-105 transition-all duration-300">
+                <Power size={34} className="text-white/60 group-hover:text-white transition-colors duration-300" />
               </div>
               <motion.span 
                 animate={{ opacity: [0.5, 1, 0.5] }}
                 transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
                 className="mt-6 text-white/50 text-sm tracking-widest uppercase font-medium"
               >
-                Tap to Start
+                Tap to enter
               </motion.span>
             </motion.div>
           )}
@@ -83,9 +94,7 @@ export default function BootSequence({ onComplete }: BootSequenceProps) {
               className="flex flex-col items-center justify-center w-full max-w-xs"
             >
               {/* Custom Logo instead of Apple */}
-              <div className="mb-16">
-                <Command size={72} className="text-white" strokeWidth={1.5} />
-              </div>
+              <div className="mb-14 text-7xl font-display italic text-gradient pr-2">IJ</div>
               
               {/* Progress Bar */}
               <div className="w-48 h-1 bg-white/20 rounded-full overflow-hidden">

@@ -38,7 +38,7 @@ export default function LinkedinApp() {
 
             <div className="mt-6 sm:mt-7">
               <div className="flex items-center gap-2">
-                <h1 className="text-xl sm:text-2xl font-bold text-gray-900">Ishaan Jha</h1>
+                <h2 className="text-xl sm:text-2xl font-bold text-gray-900">Ishaan Jha</h2>
                 <span className="text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-semibold">1st</span>
               </div>
               <p className="text-sm sm:text-base text-gray-800 mt-1 font-medium">

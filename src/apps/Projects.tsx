@@ -66,7 +66,7 @@ export default function Projects() {
       stack: "AWS Cloud · Web Development · GST Compliance · Infrastructure Optimization",
       badge: "Cut Tech Costs ~₹3,000/mo · 30-Member Team Coordination",
       desc: "Leading 30-member team across Tech, Marketing, and Sales in Founder Office. Architected enterprise-grade, GST-compliant billing software for Indian B2B markets. Slashed hosting and database overhead by ~₹3,000/month through AWS startup benefits, and redesigned the customer-facing web platform.",
-      link: "https://ishaanjha.mybuildspace.in",
+      link: "https://ishaan-jha.mybuildspace.in",
       gradient: "from-emerald-600 via-teal-700 to-cyan-800",
       icon: <FileSpreadsheet size={28} className="text-white" />,
       highlights: ["GST-Compliant Invoicing Engine", "₹36,000/yr AWS Cost Savings", "30-Member Operations Oversight", "Complete UX Overhaul"]
