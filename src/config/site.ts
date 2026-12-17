@@ -5,9 +5,11 @@
 export const SITE = {
   url: "https://ishaan-jha.mybuildspace.in",
   name: "Ishaan Jha",
-  role: "Founder Office @ Ecofone · Project Associate @ Setu",
+  role: "SME Ecosystem Intern @ Wadhwani Foundation (NEN)",
+  pastRoles: "ex-Founder Office @ Ecofone · Setu (Hundred Plus)",
   education: "IIM Bangalore (BBA DBE, 2025–28) · IIT Madras (BS Data Science, 2024–28)",
-  location: "Bengaluru, India",
+  location: "Lucknow, India",
+  resume: "/Ishaan_Jha_Resume.pdf",
   email: "ishaanjha.in@gmail.com",
 };
 

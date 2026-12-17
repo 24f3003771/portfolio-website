@@ -42,13 +42,13 @@ export default function LinkedinApp() {
                 <span className="text-xs bg-blue-100 text-blue-700 px-2 py-0.5 rounded-full font-semibold">1st</span>
               </div>
               <p className="text-sm sm:text-base text-gray-800 mt-1 font-medium">
-                Founder Office @ Ecofone (On-site) | Project Associate @ Setu (Hundred Plus)
+                SME Ecosystem Intern @ Wadhwani Foundation (NEN) | ex-Founder Office @ Ecofone & Setu
               </p>
               <p className="text-xs sm:text-sm text-gray-600 mt-1">
                 BBA @ Indian Institute of Management Bangalore · BS @ Indian Institute of Technology Madras
               </p>
               <div className="flex flex-wrap items-center gap-4 text-xs text-gray-500 mt-2.5">
-                <span className="flex items-center gap-1"><MapPin size={13} /> Bengaluru, Karnataka, India</span>
+                <span className="flex items-center gap-1"><MapPin size={13} /> Lucknow, Uttar Pradesh, India</span>
                 <span>• 500+ connections</span>
                 <span className="text-[#0a66c2] font-semibold cursor-pointer">Contact info: ishaanjha.in@gmail.com</span>
               </div>
@@ -62,6 +62,25 @@ export default function LinkedinApp() {
             <Briefcase size={20} className="text-[#0a66c2]" /> Experience
           </h2>
           
+          {/* Wadhwani Foundation NEN */}
+          <div className="flex gap-3 sm:gap-4">
+            <div className="w-12 h-12 bg-orange-50 text-orange-700 rounded-xl flex items-center justify-center shrink-0 font-bold text-xs border border-orange-200">
+              NEN
+            </div>
+            <div className="space-y-1.5 flex-1">
+              <h3 className="font-bold text-gray-900 text-sm sm:text-base">SME Ecosystem Intern</h3>
+              <p className="text-gray-800 text-xs sm:text-sm font-medium">Wadhwani Foundation – National Entrepreneurship Network (NEN) · Internship</p>
+              <p className="text-xs text-gray-500">Dec 2026 – Present · Accelerate Programme, Lucknow</p>
+              <ul className="text-xs sm:text-sm text-gray-700 space-y-1 pt-1 list-disc list-inside">
+                <li>Source and onboard manufacturing SMEs for the Wadhwani Accelerate programme, engaging business owners and building relationships with industry associations and local business networks.</li>
+                <li>Support SMEs in accessing growth opportunities, industry experts and technology solutions; coordinate workshops, roundtables and networking events.</li>
+                <li>Maintain SME databases, engagement trackers and periodic reports; drive stakeholder follow-ups against sourcing and onboarding targets.</li>
+              </ul>
+            </div>
+          </div>
+
+          <hr className="border-gray-100" />
+
           {/* Ecofone */}
           <div className="flex gap-3 sm:gap-4">
             <div className="w-12 h-12 bg-emerald-50 text-emerald-700 rounded-xl flex items-center justify-center shrink-0 font-bold text-xs border border-emerald-200">
@@ -70,13 +89,12 @@ export default function LinkedinApp() {
             <div className="space-y-1.5 flex-1">
               <h3 className="font-bold text-gray-900 text-sm sm:text-base">Founder Office (On-site)</h3>
               <p className="text-gray-800 text-xs sm:text-sm font-medium">Ecofone · Full-time</p>
-              <p className="text-xs text-gray-500">Mid-Sep 2026 – Present · Bengaluru, India</p>
+              <p className="text-xs text-gray-500">Sep 2026 – Dec 2026 · 4 mos · Bengaluru, India</p>
               <ul className="text-xs sm:text-sm text-gray-700 space-y-1 pt-1 list-disc list-inside">
-                <li>Lead and coordinate a 30-member team across Tech, Marketing and Sales, overseeing daily operations of each department.</li>
-                <li>Defined new business models and strategic changes to scale revenue, and restructured existing plans to improve efficiency and execution.</li>
-                <li>Cut technical costs (hosting, database and infrastructure) by ~₹3,000/month by identifying and securing AWS startup programme benefits.</li>
-                <li>Helped design and build an enterprise-grade, GST-compliant billing software for the Indian market.</li>
-                <li>Redesigned the company website, improving its look, structure and user experience.</li>
+                <li>Worked with a 30-member team across Tech, Marketing and Sales, overseeing daily operations and coordinating cross-department execution.</li>
+                <li>Proposed new business models and strategic changes to scale revenue; helped restructure plans to improve efficiency.</li>
+                <li>Identified and secured AWS startup programme benefits to reduce hosting and database costs (~₹3,000/month).</li>
+                <li>Helped build an enterprise-grade, GST-compliant billing software for the Indian market and redesigned the company website.</li>
               </ul>
             </div>
           </div>
@@ -91,9 +109,9 @@ export default function LinkedinApp() {
             <div className="space-y-1.5 flex-1">
               <h3 className="font-bold text-gray-900 text-sm sm:text-base">Project Associate</h3>
               <p className="text-gray-800 text-xs sm:text-sm font-medium">Hundred Plus (Setu, Startup School Platform) · Part-time</p>
-              <p className="text-xs text-gray-500">Sep 2026 – Present · Remote</p>
+              <p className="text-xs text-gray-500">Sep 2026 – Dec 2026 · Remote</p>
               <p className="text-xs sm:text-sm text-gray-700">
-                Manage Setu’s ongoing operations remotely alongside my on-site role at Ecofone, handling project coordination, execution and stakeholder communication. Own product direction and delivery for the platform, building on the LMS and ecosystem tools created during my internship.
+                Managed Setu’s operations remotely, handling project coordination, execution and stakeholder communication; owned product direction and delivery.
               </p>
             </div>
           </div>
@@ -111,9 +129,8 @@ export default function LinkedinApp() {
               <p className="text-xs text-gray-500">Feb 2026 – Sep 2026 · 8 mos · Bengaluru</p>
               <ul className="text-xs sm:text-sm text-gray-700 space-y-1 pt-1 list-disc list-inside">
                 <li>Co-built Setu LMS 0→1, owning product architecture, feature scoping, GTM, UI/UX and in-house development.</li>
-                <li>Built the website and 5+ startup ecosystem tools end-to-end, covering product strategy, tech-stack selection, design, development and deployment.</li>
-                <li>Built 2,000+ structured records across VCs, incubators, grants and events, and generated 1,000+ leads for ecosystem outreach and research.</li>
-                <li>Identified and secured $1,000 in AWS credits by researching startup programmes, evaluating infrastructure options and driving onboarding.</li>
+                <li>Built the website and 5+ startup ecosystem tools end-to-end; compiled 10,000+ structured records across VCs, incubators, grants and events.</li>
+                <li>Secured $1,000 in AWS credits by researching startup programmes and driving the application and onboarding process.</li>
                 <li>Co-organised 3 events (200+ participants each), managing outreach, logistics, stakeholder coordination and on-ground execution.</li>
               </ul>
             </div>

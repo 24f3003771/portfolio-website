@@ -70,7 +70,7 @@ export default function BootSequence({ onComplete }: BootSequenceProps) {
                 <span className="block text-5xl sm:text-6xl font-bold tracking-[-0.04em] text-white">
                   Ishaan <span className="font-display italic font-normal text-gradient pr-1">Jha</span>
                 </span>
-                <span className="block mt-3 text-sm text-white/50 leading-relaxed">Founder Office @ Ecofone<span className="hidden sm:inline"> · </span><br className="sm:hidden" />IIM Bangalore × IIT Madras</span>
+                <span className="block mt-3 text-sm text-white/50 leading-relaxed">SME Ecosystem @ Wadhwani Foundation<span className="hidden sm:inline"> · </span><br className="sm:hidden" />IIM Bangalore × IIT Madras</span>
               </p>
               <div className="w-20 h-20 rounded-full glass-dark flex items-center justify-center group-hover:bg-white/10 group-hover:shadow-[0_0_40px_rgba(167,139,250,0.45)] group-hover:scale-105 transition-all duration-300">
                 <Power size={34} className="text-white/60 group-hover:text-white transition-colors duration-300" />

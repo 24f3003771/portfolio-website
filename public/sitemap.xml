@@ -10,4 +10,10 @@
       <image:title>Ishaan Jha</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://ishaan-jha.mybuildspace.in/Ishaan_Jha_Resume.pdf</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>

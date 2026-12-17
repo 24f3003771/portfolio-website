@@ -1,7 +1,7 @@
 import { useRef } from "react";
 import { motion, useMotionValue, useSpring, useTransform, type MotionValue } from "framer-motion";
 import type { ReactNode } from "react";
-import { Mail } from "lucide-react";
+import { Mail, FileText } from "lucide-react";
 import { APPS_CONFIG } from "../config/apps";
 import { SITE, SOCIALS } from "../config/site";
 import { LinkedInIcon, GitHubIcon, InstagramIcon } from "./BrandIcons";
@@ -73,6 +73,7 @@ export default function Dock({ onOpen, openWindows = [] }: { onOpen: (id: string
     ...(SOCIALS.instagram
       ? [{ label: "Instagram", href: SOCIALS.instagram, el: <div className={`${tile} bg-gradient-to-tr from-amber-400 via-pink-500 to-purple-600`}><InstagramIcon size={24} className="text-white w-1/2 h-1/2" /></div> }]
       : []),
+    { label: "Resume (PDF)", href: SITE.resume, el: <div className={`${tile} bg-gradient-to-br from-amber-300 to-orange-500`}><FileText className="text-white w-1/2 h-1/2" /></div> },
     { label: "Email me", href: `mailto:${SITE.email}`, el: <div className={`${tile} bg-gradient-to-br from-cyan-400 to-blue-600`}><Mail className="text-white w-1/2 h-1/2" /></div> },
   ];
 

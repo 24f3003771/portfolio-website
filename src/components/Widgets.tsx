@@ -58,9 +58,9 @@ export default function Widgets() {
   const [now, setNow] = useState(new Date());
   const [wx, setWx] = useState<Weather | null>(null);
 
-  // Live Bengaluru weather (Open-Meteo, no API key). Falls back silently.
+  // Live Lucknow weather (Open-Meteo, no API key). Falls back silently.
   useEffect(() => {
-    fetch("https://api.open-meteo.com/v1/forecast?latitude=12.97&longitude=77.59&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Asia%2FKolkata&forecast_days=1")
+    fetch("https://api.open-meteo.com/v1/forecast?latitude=26.85&longitude=80.95&current=temperature_2m,weather_code&daily=temperature_2m_max,temperature_2m_min&timezone=Asia%2FKolkata&forecast_days=1")
       .then((r) => r.json())
       .then((d) =>
         setWx({
@@ -79,7 +79,7 @@ export default function Widgets() {
     return () => clearInterval(timer);
   }, []);
 
-  // Clock in Bengaluru time regardless of visitor timezone
+  // Clock in India time regardless of visitor timezone
   const blr = new Date(now.toLocaleString("en-US", { timeZone: "Asia/Kolkata" }));
   const s = blr.getSeconds();
   const m = blr.getMinutes();
@@ -89,8 +89,8 @@ export default function Widgets() {
   const hourDeg = ((h + m / 60) / 12) * 360;
 
   const now_items = [
-    { icon: <Briefcase size={14} />, color: "text-emerald-300 bg-emerald-400/15", title: "Founder Office", sub: "Ecofone · on-site" },
-    { icon: <Rocket size={14} />, color: "text-violet-300 bg-violet-400/15", title: "Project Associate", sub: "Setu · remote" },
+    { icon: <Briefcase size={14} />, color: "text-orange-300 bg-orange-400/15", title: "SME Ecosystem Intern", sub: "Wadhwani Foundation · NEN, Lucknow" },
+    { icon: <Rocket size={14} />, color: "text-violet-300 bg-violet-400/15", title: "Previously", sub: "Founder Office @ Ecofone · Setu" },
     { icon: <GraduationCap size={14} />, color: "text-amber-300 bg-amber-400/15", title: "IIM Bangalore × IIT Madras", sub: "BBA DBE · BS Data Science" },
   ];
 
@@ -103,8 +103,8 @@ export default function Widgets() {
             {now.toLocaleDateString("en-US", { weekday: "long" })}
           </div>
           {[
-            { c: "bg-rose-400", t: "Founder's Office sync", time: "09:30" },
-            { c: "bg-violet-400", t: "Setu product review", time: "14:00" },
+            { c: "bg-rose-400", t: "SME onboarding calls", time: "10:00" },
+            { c: "bg-violet-400", t: "Industry roundtable", time: "15:00" },
             { c: "bg-cyan-400", t: "Ship something new", time: "21:00" },
           ].map((e) => (
             <div key={e.t} className="flex items-start gap-2">
@@ -126,7 +126,7 @@ export default function Widgets() {
           className="flex-1 rounded-[26px] p-4 text-white flex flex-col justify-between bg-gradient-to-b from-sky-500/80 to-indigo-700/80 backdrop-blur-xl border border-white/15 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.7)]"
         >
           <div>
-            <div className="text-[13px] font-semibold">Bengaluru</div>
+            <div className="text-[13px] font-semibold">Lucknow</div>
             <div className="text-[44px] font-light leading-none mt-1">{wx ? `${wx.temp}°` : "--°"}</div>
           </div>
           <div>
@@ -149,7 +149,7 @@ export default function Widgets() {
                 {n}
               </div>
             ))}
-            <span className="absolute top-[34px] text-[9px] font-bold tracking-wider text-white/35">BLR</span>
+            <span className="absolute top-[34px] text-[9px] font-bold tracking-wider text-white/35">LKO</span>
             <div className="absolute w-[3px] h-[30px] bg-white rounded-full origin-bottom" style={{ bottom: "50%", transform: `rotate(${hourDeg}deg)` }} />
             <div className="absolute w-[2px] h-[44px] bg-white/85 rounded-full origin-bottom" style={{ bottom: "50%", transform: `rotate(${minuteDeg}deg)` }} />
             <div className="absolute w-[1.5px] h-[48px] bg-amber-400 rounded-full origin-bottom" style={{ bottom: "50%", transform: `rotate(${secondDeg}deg)` }} />

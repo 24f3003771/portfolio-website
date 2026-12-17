@@ -3,26 +3,35 @@ import { Briefcase, ShieldCheck, Terminal as TerminalIcon } from "lucide-react";
 export default function Experience() {
   const experiences = [
     {
+      title: "SME Ecosystem Intern",
+      company: "Wadhwani Foundation – National Entrepreneurship Network (NEN) · Accelerate Programme, Lucknow",
+      date: "Dec 2026 – Present",
+      badge: "Current Role",
+      points: [
+        "Source and onboard manufacturing SMEs for the Wadhwani Accelerate programme, engaging business owners and building relationships with industry associations and local business networks.",
+        "Support SMEs in accessing growth opportunities, industry experts and technology solutions; coordinate workshops, roundtables and networking events.",
+        "Maintain SME databases, engagement trackers and periodic reports; drive stakeholder follow-ups against sourcing and onboarding targets."
+      ]
+    },
+    {
       title: "Founder Office (On-site)",
       company: "Ecofone",
-      date: "Mid-Sep 2026 – Present",
-      badge: "Current Leadership",
+      date: "Sep 2026 – Dec 2026",
+      badge: "Operations & Strategy",
       points: [
-        "Lead and coordinate a 30-member team across Tech, Marketing and Sales, overseeing daily departmental operations.",
-        "Defined new business models and strategic pivots to scale revenue; restructured existing roadmaps to improve execution efficiency.",
-        "Cut technical costs (hosting, database and infrastructure) by ~₹3,000/month by identifying and securing AWS startup programme benefits.",
-        "Helped design and build an enterprise-grade, GST-compliant billing software for the Indian market.",
-        "Redesigned the company website, significantly improving its look, structure and user experience."
+        "Worked with a 30-member team across Tech, Marketing and Sales, overseeing daily operations and coordinating cross-department execution.",
+        "Proposed new business models and strategic changes to scale revenue; helped restructure plans to improve efficiency.",
+        "Identified and secured AWS startup programme benefits to reduce hosting and database costs (~₹3,000/month).",
+        "Helped build an enterprise-grade, GST-compliant billing software for the Indian market and redesigned the company website."
       ]
     },
     {
       title: "Project Associate",
       company: "Hundred Plus (Setu, Startup School Platform)",
-      date: "Sep 2026 – Present",
+      date: "Sep 2026 – Dec 2026",
       badge: "Remote Execution",
       points: [
-        "Manage Setu’s ongoing operations remotely alongside on-site role at Ecofone, handling project coordination, execution and stakeholder communication.",
-        "Own product direction and delivery for the platform, scaling the LMS and startup ecosystem tools created during internship."
+        "Managed Setu's operations remotely, handling project coordination, execution and stakeholder communication; owned product direction and delivery."
       ]
     },
     {
@@ -32,9 +41,8 @@ export default function Experience() {
       badge: "0 → 1 Product Launch",
       points: [
         "Co-built Setu LMS 0→1, owning product architecture, feature scoping, GTM, UI/UX and in-house development.",
-        "Built the website and 5+ startup ecosystem tools end-to-end, covering product strategy, tech-stack selection, design, development and deployment.",
-        "Built 2,000+ structured records across VCs, incubators, grants and events, and generated 1,000+ leads for ecosystem outreach and research.",
-        "Identified and secured $1,000 in AWS credits by researching startup programmes, evaluating infrastructure options and driving onboarding.",
+        "Built the website and 5+ startup ecosystem tools end-to-end; compiled 10,000+ structured records across VCs, incubators, grants and events.",
+        "Secured $1,000 in AWS credits by researching startup programmes and driving the application and onboarding process.",
         "Co-organised 3 events (200+ participants each), managing outreach, logistics, stakeholder coordination and on-ground execution."
       ]
     },
@@ -64,7 +72,7 @@ export default function Experience() {
       role: "Head, Documentation, Research & Design",
       org: "Tesseract Club, IIT Madras",
       year: "2025",
-      desc: "Led 1 major flagship event end-to-end, drafted sponsorship proposals and execution flows for 5+ events, and owned research, the design lifecycle and all club documentation."
+      desc: "Led 1 flagship event end-to-end and drafted sponsorship proposals and execution plans for 5+ events; owned research, design and club documentation."
     },
     {
       role: "Documentation Coordinator",
@@ -83,7 +91,7 @@ export default function Experience() {
           <span className="text-purple-400 font-bold">ishaan@macbook-pro</span>:~$ cat experience.txt
         </p>
         <p className="text-xs text-white/50 mt-1 font-sans">
-          Founder Office @ Ecofone · Project Associate @ Setu · IIM-B & IIT-M
+          SME Ecosystem Intern @ Wadhwani Foundation (NEN) · ex-Ecofone, Setu · IIM-B & IIT-M
         </p>
       </div>
 

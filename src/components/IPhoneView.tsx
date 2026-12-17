@@ -222,12 +222,12 @@ export default function IPhoneView({
     },
     {
       id: "notif-2",
-      app: "Ecofone",
-      icon: "🏢",
-      color: "bg-emerald-600",
+      app: "Wadhwani NEN",
+      icon: "🏭",
+      color: "bg-orange-600",
       time: "1h ago",
-      title: "Team Standup & AWS Credits",
-      desc: "30-member departmental sync ready. AWS cost reductions tracked at ~₹3,000/mo."
+      title: "SME Roundtable · Lucknow",
+      desc: "Manufacturing SME owners confirmed for this week's Accelerate programme roundtable."
     },
     {
       id: "notif-3",
@@ -236,7 +236,7 @@ export default function IPhoneView({
       color: "bg-purple-600",
       time: "3h ago",
       title: "Cohort Platform Active",
-      desc: "3,000+ IIM-B students active. Internship Hunter live with 500+ scraped live opportunities."
+      desc: "Built for 3,000+ IIM-B students (in testing). Internship Hunter backed by 500+ career-portal links."
     },
     {
       id: "notif-4",
@@ -431,8 +431,8 @@ export default function IPhoneView({
                     <span className="text-sm font-bold text-white">Ishaan Jha</span>
                     <span className="w-2 h-2 rounded-full bg-blue-500 inline-block" />
                   </div>
-                  <span className="text-xs text-blue-300 font-medium">Founder Office @ Ecofone</span>
-                  <span className="text-[11px] text-white/60 mt-0.5">IIM-B ('28) · IIT-M ('28) · Setu</span>
+                  <span className="text-xs text-blue-300 font-medium">SME Ecosystem @ Wadhwani NEN</span>
+                  <span className="text-[11px] text-white/60 mt-0.5">IIM-B ('28) · IIT-M ('28)</span>
                 </div>
               </div>
 
@@ -441,7 +441,7 @@ export default function IPhoneView({
                   <Sparkles size={11} /> Active
                 </span>
                 <span className="text-[10px] text-white/50 flex items-center gap-0.5 mt-1">
-                  <MapPin size={10} /> Bengaluru
+                  <MapPin size={10} /> Lucknow
                 </span>
                 <span className="text-[10px] text-white/40 mt-0.5">{dateStr}</span>
               </div>
@@ -495,9 +495,9 @@ export default function IPhoneView({
 
               <div className="flex flex-col items-end text-right">
                 <span className="text-[10px] text-cyan-300 font-mono bg-black/40 px-2.5 py-1 rounded-full border border-white/10">
-                  30-Member Lead
+                  3 Podiums
                 </span>
-                <span className="text-[10px] text-white/50 mt-1.5">Ecofone On-site</span>
+                <span className="text-[10px] text-white/50 mt-1.5">Nova · Saavan '25</span>
               </div>
             </motion.div>
 

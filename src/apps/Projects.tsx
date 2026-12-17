@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { ExternalLink, Sparkles, Rocket, FileSpreadsheet } from "lucide-react";
+import { ExternalLink, Sparkles, Rocket, FileSpreadsheet, Mountain } from "lucide-react";
 
 export interface ProjectItem {
   id: string;
@@ -25,21 +25,21 @@ export default function Projects() {
       subtitle: "Alternate B-School Platform & LMS for Aspiring Founders",
       category: "live",
       stack: "Next.js · Node.js · AWS Cloud · LMS Architecture · PostgreSQL · Tailwind",
-      badge: "Co-Built 0→1 · 2,000+ Ecosystem Records · $1,000 AWS",
-      desc: "Co-built the Setu LMS platform from 0 to 1 as Project Associate / Founder Office Intern. Owned product architecture, feature scoping, UI/UX, and in-house engineering. Built 5+ startup ecosystem tools, curated 2,000+ verified VC & incubator records, generated 1,000+ leads, and secured $1,000 in AWS credits.",
+      badge: "Co-Built 0→1 · 10,000+ Ecosystem Records · $1,000 AWS",
+      desc: "Co-built the Setu LMS platform from 0 to 1 as Project Associate / Founder Office Intern. Owned product architecture, feature scoping, UI/UX, and in-house engineering. Built the website and 5+ startup ecosystem tools end-to-end, compiled 10,000+ structured records across VCs, incubators, grants and events, secured $1,000 in AWS credits, and co-organised 3 events with 200+ participants each.",
       link: "https://setustartupschool.com/",
       gradient: "from-purple-600 via-indigo-700 to-slate-900",
       icon: <img src="/setu-icon.png" alt="Setu Startup School" className="w-8 h-8 object-contain drop-shadow" />,
-      highlights: ["LMS Architecture 0→1", "2,000+ VC / Incubator Database", "$1,000 AWS Credits Secured", "3 On-Ground Startup Summits"]
+      highlights: ["LMS Architecture 0→1", "10,000+ VC / Incubator / Grant Records", "$1,000 AWS Credits Secured", "3 On-Ground Startup Summits"]
     },
     {
       id: "nova",
-      title: "Nova Unplugged ('26)",
+      title: "Nova Unplugged & Nova Online 2026",
       subtitle: "Annual Campus Immersion & College Fest Platform · IIM Bangalore",
       category: "live",
       stack: "Next.js · Node.js · PostgreSQL · Tailwind · QR Gate Scanning · Admin Portal",
       badge: "Shipped in <48 Hours · 500+ Attendees · #1 on Google",
-      desc: "Co-built from 0 to production in under 48 hours via AI-directed engineering (Antigravity, Claude, Cursor, GLM), handling 500+ users on zero-cost infrastructure with 0ms downtime. Delivered authentication, ticketing, instant QR entry scanners, dynamic admin dashboard, and full attendee flow.",
+      desc: "Co-built from 0 to production in under 48 hours via AI-directed engineering (Antigravity, Claude, Cursor, GLM), handling 500+ users on zero-cost infrastructure with 0ms downtime. Delivered authentication, ticketing, instant QR entry scanners, dynamic admin dashboard, and full attendee flow. Also built the Nova Online 2026 website — the online version of the platform for IIM Bangalore's Nova fest.",
       link: "https://nova-unplugged.dbeos.in/",
       gradient: "from-orange-500 via-amber-600 to-red-600",
       icon: <img src="/nova-logo.png" alt="Nova Unplugged" className="w-8 h-8 object-contain drop-shadow" />,
@@ -51,7 +51,7 @@ export default function Projects() {
       subtitle: "Gamified Academic Platform & Operating System for IIM Bangalore DBE",
       category: "live",
       stack: "Full-Stack · Web Scraping Engine · Career Portals Pipeline · Analytics",
-      badge: "Built for 3,000+ Users · 500+ Live Internships",
+      badge: "Built for 3,000+ Users (in testing) · Launching Soon",
       desc: "Co-founded and engineered the premier student platform for the IIM Bangalore BBA DBE cohort. Features 'Internship Hunter' with 500+ scraped career links and 100+ live opportunity data points, CGPA & attendance calculators, curated peer notes, and study tools built on zero budget.",
       link: "https://dbeos.in/",
       gradient: "from-blue-600 via-indigo-600 to-cyan-700",
@@ -65,11 +65,24 @@ export default function Projects() {
       category: "enterprise",
       stack: "AWS Cloud · Web Development · GST Compliance · Infrastructure Optimization",
       badge: "Cut Tech Costs ~₹3,000/mo · 30-Member Team Coordination",
-      desc: "Leading 30-member team across Tech, Marketing, and Sales in Founder Office. Architected enterprise-grade, GST-compliant billing software for Indian B2B markets. Slashed hosting and database overhead by ~₹3,000/month through AWS startup benefits, and redesigned the customer-facing web platform.",
+      desc: "Worked with a 30-member team across Tech, Marketing and Sales in the Founder Office (Sep – Dec 2026). Architected enterprise-grade, GST-compliant billing software for Indian B2B markets. Slashed hosting and database overhead by ~₹3,000/month through AWS startup benefits, and redesigned the customer-facing web platform.",
       link: "https://ishaan-jha.mybuildspace.in",
       gradient: "from-emerald-600 via-teal-700 to-cyan-800",
       icon: <FileSpreadsheet size={28} className="text-white" />,
-      highlights: ["GST-Compliant Invoicing Engine", "₹36,000/yr AWS Cost Savings", "30-Member Operations Oversight", "Complete UX Overhaul"]
+      highlights: ["GST-Compliant Invoicing Engine", "₹36,000/yr AWS Cost Savings", "30-Member Cross-Team Operations", "Complete UX Overhaul"]
+    },
+    {
+      id: "trekking",
+      title: "Trekking Management Application V2",
+      subtitle: "Full-Stack Booking System · IIT Madras MAD-1 Project",
+      category: "enterprise",
+      stack: "Python · Flask · SQLAlchemy · SQLite3 · Jinja2 · Bootstrap 5",
+      badge: "Transaction-Safe Slot Booking · Role-Based Access",
+      desc: "Full-stack web app with Admin, Staff and Trekker modules. Implements transaction-safe slot booking to prevent overbooking, trek search & filtering, and role-based login across all three user types.",
+      link: "https://github.com/24f3003771",
+      gradient: "from-lime-600 via-emerald-700 to-teal-900",
+      icon: <Mountain size={28} className="text-white" />,
+      highlights: ["Admin / Staff / Trekker Modules", "No-Overbooking Transactions", "Trek Filtering & Search", "Role-Based Authentication"]
     },
     {
       id: "cosmologia",
@@ -130,7 +143,7 @@ export default function Projects() {
           {[
             { id: "all", label: `All Projects (${projects.length})` },
             { id: "live", label: "Live Platforms (3)" },
-            { id: "enterprise", label: "Enterprise Software (1)" },
+            { id: "enterprise", label: "Full-Stack Software (2)" },
             { id: "interactive", label: "3D & Simulation (1)" }
           ].map((tab) => (
             <button

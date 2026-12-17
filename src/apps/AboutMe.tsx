@@ -1,4 +1,4 @@
-import { Mail, Phone, CheckCircle2, Award, GraduationCap, Sparkles, Briefcase, ExternalLink } from "lucide-react";
+import { Mail, Phone, CheckCircle2, Award, GraduationCap, Sparkles, Briefcase, ExternalLink, FileText } from "lucide-react";
 import ishaanPhoto from "../assets/ishaan.jpg";
 
 export default function AboutMe() {
@@ -25,7 +25,7 @@ export default function AboutMe() {
           <Sparkles size={18} className="text-amber-400" />
         </div>
         <p className="text-sm sm:text-base text-cyan-300 font-medium mt-1">
-          Founder Office @ Ecofone · Project Associate @ Setu
+          SME Ecosystem Intern @ Wadhwani Foundation (NEN)
         </p>
         <p className="text-xs sm:text-sm text-white/70 mt-0.5">
           Student @ IIM Bangalore (2025–28) & IIT Madras (2024–28)
@@ -41,7 +41,7 @@ export default function AboutMe() {
           <GraduationCap size={13} /> IIT Madras (BS Data Science '28)
         </span>
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-blue-500/20 text-blue-300 border border-blue-500/30">
-          <Briefcase size={13} /> Founder Office @ Ecofone
+          <Briefcase size={13} /> Wadhwani Foundation · NEN
         </span>
         <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/30">
           <Award size={13} /> Founder @ DBE-OS
@@ -51,7 +51,7 @@ export default function AboutMe() {
       {/* Bio Summary Card */}
       <div className="bg-black/40 backdrop-blur-md p-5 rounded-2xl border border-white/10 w-full max-w-lg text-xs sm:text-sm text-white/90 leading-relaxed shadow-xl text-left space-y-3">
         <p>
-          I lead cross-functional operations and business modeling at <span className="text-white font-semibold">Ecofone</span> (on-site, managing a 30-member team across Tech, Sales & Marketing), while driving product direction remotely as Project Associate at <span className="text-white font-semibold">Setu (Hundred Plus)</span>.
+          I'm an IIM Bangalore and IIT Madras student with hands-on startup, product and SME ecosystem experience. Right now I work with manufacturing SMEs as an SME Ecosystem Intern on <span className="text-white font-semibold">Wadhwani Foundation's</span> Accelerate programme in Lucknow. Before that I was in the Founder Office at <span className="text-white font-semibold">Ecofone</span> (30-member team across Tech, Sales & Marketing) and co-built Setu's LMS 0→1 at <span className="text-white font-semibold">Hundred Plus</span>.
         </p>
         <p className="text-white/70 text-xs">
           Passionate about <span className="text-cyan-300 font-medium">AI-Directed Development</span>, cost-optimization, data science, and rapidly shipping 0→1 products (co-built Nova Unplugged in &lt;48h, DBE-OS for 3,000+ students, and enterprise billing systems).
@@ -104,6 +104,14 @@ export default function AboutMe() {
           className="flex-1 min-w-[130px] px-4 py-2.5 bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-semibold rounded-xl backdrop-blur-sm transition-all border border-white/10 flex items-center justify-center gap-1.5"
         >
           GitHub <ExternalLink size={13} />
+        </a>
+        <a 
+          href="/Ishaan_Jha_Resume.pdf" 
+          target="_blank" 
+          rel="noopener" 
+          className="flex-1 min-w-[130px] px-4 py-2.5 bg-amber-400 hover:bg-amber-300 text-black text-xs sm:text-sm font-semibold rounded-xl transition-all shadow-md flex items-center justify-center gap-1.5"
+        >
+          Resume <FileText size={13} />
         </a>
       </div>
     </div>
